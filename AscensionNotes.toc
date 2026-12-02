@@ -1,11 +1,12 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Ascension Notes
+## RequiredDeps: AscensionFactory
 ## Notes: A minimalist and fast note taking add-on.
 ## Author: Aka-DoctorCode
 ## Category: Tools
 ## Version: @project-version@
 ## SavedVariables: AscensionNotesDB
-## IconTexture: Interface\AddOns\AscensionNotes\Media\AkaDoctorCode.png
+## IconTexture: Interface\AddOns\AscensionNotes\Media\AkaDoctorCode.jpeg
 ## X-Curse-Project-ID: 1419145
 ## X-Wago-ID: mNw7vlNo
 
